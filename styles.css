@@ -87,7 +87,7 @@ a:hover .arw,button:hover .arw{transform:translate(2px,-2px)}
 /* ---------- Hero ---------- */
 .hero{min-height:max(640px,100svh);background:var(--navy);color:var(--on-navy);position:relative;display:flex;align-items:flex-end;overflow:hidden}
 .hero-media{position:absolute;inset:0}
-.hero-image{position:absolute;inset:0;background:url("assets/event-services-collage.webp") center 52%/cover no-repeat}
+.hero-image{position:absolute;inset:0;background:url("assets/hero-1600.webp") center 52%/cover no-repeat}
 .hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,17,28,.92) 0%,rgba(9,17,28,.7) 45%,rgba(9,17,28,.25) 100%),linear-gradient(0deg,rgba(9,17,28,.85) 0%,transparent 55%),linear-gradient(180deg,rgba(9,17,28,.6) 0%,transparent 25%)}
 .hero-content{position:relative;z-index:1;width:100%;padding:calc(var(--header-h) + 6rem) var(--pad) clamp(5.5rem,10vh,7.5rem)}
 .hero h1{font-size:clamp(2.75rem,6.6vw,5.5rem);line-height:1.02;letter-spacing:-.025em;max-width:13ch;font-weight:400}
@@ -216,7 +216,7 @@ a:hover .arw,button:hover .arw{transform:translate(2px,-2px)}
 
 /* Booking */
 .booking-section{position:relative;background:var(--navy-deep);color:var(--on-navy)}
-.booking-backdrop{position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,17,28,.95) 35%,rgba(9,17,28,.72)),url("assets/event-services-collage.webp") center/cover}
+.booking-backdrop{position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,17,28,.95) 35%,rgba(9,17,28,.72)),url("assets/hero-1600.webp") center/cover}
 .booking-inner{position:relative;display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(3rem,8vw,7rem)}
 .booking-copy h2{color:var(--on-navy)}
 .booking-copy h2 em{color:var(--gold-2)}
@@ -248,6 +248,7 @@ a:hover .arw,button:hover .arw{transform:translate(2px,-2px)}
 .footer-cta:hover{color:var(--gold-2)}
 .footer-main{display:flex;align-items:center;justify-content:space-between;gap:2rem;padding:2rem 0;border-top:1px solid var(--line-navy)}
 .footer-main>p{max-width:46ch;color:var(--on-navy-2);margin:0}
+.footer-main>p a{color:var(--gold-2);border-bottom:1px solid currentColor}
 .footer-bottom{border-top:1px solid var(--line-navy);padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;color:var(--on-navy-2);font-size:.6875rem}
 .footer-bottom a{color:var(--gold-2)}
 
