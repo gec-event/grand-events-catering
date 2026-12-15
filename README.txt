@@ -22,7 +22,7 @@ BEFORE PUBLISHING
 -----------------
 1. Open script.js.
 2. Set SITE_CONFIG.whatsappNumber to your WhatsApp number in international format, digits only.
-   It currently holds a TEST number (923001234567). Replace it with your real number.
+   It is set to the business number 923212665577.
    This one number drives the booking form, the floating WhatsApp button and the number shown in the booking section.
    The WhatsApp button always shows; if the number is blank it scrolls to the booking form instead.
 3. Confirm or replace the temporary business name "Grand Events & Catering".
