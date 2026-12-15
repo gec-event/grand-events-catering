@@ -3,192 +3,323 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101b2b">
+  <meta name="theme-color" content="#0f1a29">
   <meta name="description" content="Grand Events & Catering — food, tent services, live cooking and complete event planning for celebrations and corporate gatherings.">
   <title>Grand Events & Catering | Every Occasion, Beautifully Arranged</title>
+  <link rel="preload" href="assets/fonts/bodoni-moda-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="announcement">FOOD • TENT SERVICES • COMPLETE EVENT MANAGEMENT</div>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header" id="top">
-    <a class="brand" href="#top" aria-label="Grand Events and Catering home">
-      <span class="brand-mark">G<span>E</span></span>
-      <span class="brand-copy"><strong>GRAND EVENTS</strong><small>& CATERING</small></span>
-    </a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
-    <nav class="main-nav" aria-label="Main navigation">
-      <a href="#home">Home</a>
-      <a href="#services">Services</a>
-      <a href="#about">About</a>
-      <a href="#gallery">Gallery</a>
-      <a href="#packages">Packages</a>
-      <a class="nav-cta" href="#booking">Get a Quote <span>↗</span></a>
-    </nav>
+    <div class="announcement">Food <i></i> Tent services <i></i> Complete event management</div>
+    <div class="header-bar">
+      <a class="brand" href="#top" aria-label="Grand Events and Catering home">
+        <span class="brand-mark" aria-hidden="true">G<span>E</span></span>
+        <span class="brand-copy"><strong>Grand Events</strong><small>&amp; Catering</small></span>
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav"><span></span><span></span></button>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#menus">Menus</a>
+        <a href="#about">About</a>
+        <a href="#packages">Packages</a>
+        <a href="#gallery">Gallery</a>
+        <a class="nav-cta" href="#booking">Get a Quote <span class="arw" aria-hidden="true"></span></a>
+      </nav>
+    </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero" id="home">
-      <div class="hero-image"></div>
-      <div class="hero-shade"></div>
-      <div class="hero-content">
-        <p class="eyebrow"><span></span> YOUR CELEBRATION, OUR COMMITMENT</p>
-        <h1>Every occasion.<br><em>Beautifully</em> arranged.</h1>
-        <p class="hero-lede">From memorable menus to elegant tent setups and complete event coordination, we bring every detail together so you can enjoy the moment.</p>
-        <div class="hero-actions">
-          <a class="button button-gold" href="#booking">Plan Your Event <span>↗</span></a>
-          <a class="button button-outline" href="#services">Explore Services</a>
-        </div>
-        <div class="hero-note"><span class="note-line"></span><span>FOOD · HOSPITALITY · CELEBRATIONS</span></div>
+      <div class="hero-media" aria-hidden="true">
+        <div class="hero-image"></div>
+        <div class="hero-shade"></div>
       </div>
-      <div class="hero-side-label">MADE FOR MOMENTS THAT MATTER</div>
+      <div class="hero-content">
+        <h1>
+          <span class="line"><span class="line-inner" style="--i:0">Every occasion.</span></span>
+          <span class="line"><span class="line-inner" style="--i:1"><em>Beautifully</em> arranged.</span></span>
+        </h1>
+        <div class="hero-foot">
+          <p class="hero-lede" data-hero-fade>From memorable menus to elegant tent setups and complete event coordination, we bring every detail together so you can enjoy the moment.</p>
+          <div class="hero-actions" data-hero-fade>
+            <a class="button button-gold" href="#booking">Plan Your Event <span class="arw" aria-hidden="true"></span></a>
+            <a class="button button-outline" href="#services">Explore Services</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-note" data-hero-fade><span class="note-line"></span><span>Your celebration, our commitment</span></div>
+      <div class="hero-side-label" data-hero-fade>Made for moments that matter</div>
     </section>
 
-    <section class="intro-strip">
-      <div><span class="strip-number">01</span><span>Thoughtful planning</span></div>
-      <div><span class="strip-number">02</span><span>Quality food & service</span></div>
-      <div><span class="strip-number">03</span><span>Beautiful event setups</span></div>
-      <div><span class="strip-number">04</span><span>One trusted team</span></div>
+    <section class="intro-strip" aria-label="Why choose us">
+      <div data-reveal style="--i:0">Thoughtful planning</div>
+      <div data-reveal style="--i:1">Quality food &amp; service</div>
+      <div data-reveal style="--i:2">Beautiful event setups</div>
+      <div data-reveal style="--i:3">One trusted team</div>
     </section>
 
     <section class="section services-section" id="services">
       <div class="section-heading">
-        <div>
-          <p class="eyebrow dark"><span></span> WHAT WE DO</p>
-          <h2>Everything your event<br>needs, <em>under one roof.</em></h2>
-        </div>
+        <h2 data-reveal>Everything your event needs, <em>under one roof.</em></h2>
         <p class="section-intro">Whether you are hosting an intimate family gathering or a grand celebration, our services are designed to work together seamlessly.</p>
       </div>
-      <div class="service-grid">
-        <article class="service-card service-food">
-          <div class="service-photo"></div><span class="service-index">01 / CATERING</span>
-          <div class="service-card-content"><span class="service-icon">✦</span><h3>Food & Catering</h3><p>Carefully prepared menus, buffet arrangements and attentive food service for every kind of gathering.</p><a href="#booking" class="text-link">Discuss your menu <span>↗</span></a></div>
+      <div class="service-list">
+        <article class="service-row">
+          <div class="service-photo" data-reveal="wipe"><img src="assets/buffet-catering.webp" alt="" width="1204" height="1600" loading="lazy"></div>
+          <h3>Food &amp; Catering</h3>
+          <div class="service-body"><p>Carefully prepared menus, buffet arrangements and attentive food service for every kind of gathering.</p><a href="#booking" class="text-link">Discuss your menu <span class="arw" aria-hidden="true"></span></a></div>
         </article>
-        <article class="service-card service-tent">
-          <div class="service-photo"></div><span class="service-index">02 / TENT SERVICES</span>
-          <div class="service-card-content"><span class="service-icon">✧</span><h3>Tent & Marquee</h3><p>Elegant tenting, seating, tables and practical arrangements to make your venue welcoming and comfortable.</p><a href="#booking" class="text-link">Plan your setup <span>↗</span></a></div>
+        <article class="service-row">
+          <div class="service-photo" data-reveal="wipe"><img src="assets/marquee-tent-setup.webp" alt="" width="1600" height="1200" loading="lazy"></div>
+          <h3>Tent &amp; Marquee</h3>
+          <div class="service-body"><p>Elegant tenting, seating, tables and practical arrangements to make your venue welcoming and comfortable.</p><a href="#booking" class="text-link">Plan your setup <span class="arw" aria-hidden="true"></span></a></div>
         </article>
-        <article class="service-card service-cooking">
-          <div class="service-photo"></div><span class="service-index">03 / LIVE COOKING</span>
-          <div class="service-card-content"><span class="service-icon">✦</span><h3>Food & Cooking</h3><p>Live cooking, BBQ, traditional favourites and chef services prepared around your event requirements.</p><a href="#booking" class="text-link">Explore food options <span>↗</span></a></div>
+        <article class="service-row">
+          <div class="service-photo" data-reveal="wipe"><img src="assets/live-cooking-tandoor.webp" alt="" width="1204" height="1600" loading="lazy"></div>
+          <h3>Food &amp; Cooking</h3>
+          <div class="service-body"><p>Live cooking, BBQ, traditional favourites and chef services prepared around your event requirements.</p><a href="#booking" class="text-link">Explore food options <span class="arw" aria-hidden="true"></span></a></div>
         </article>
-        <article class="service-card service-events">
-          <div class="service-photo"></div><span class="service-index">04 / EVENT MANAGEMENT</span>
-          <div class="service-card-content"><span class="service-icon">✧</span><h3>Complete Events</h3><p>From the first idea to the final detail, bring décor, venue setup, catering and coordination together.</p><a href="#booking" class="text-link">Start planning <span>↗</span></a></div>
+        <article class="service-row">
+          <div class="service-photo" data-reveal="wipe"><img src="assets/mehndi-stage-decoration.webp" alt="" width="1600" height="1204" loading="lazy"></div>
+          <h3>Complete Events</h3>
+          <div class="service-body"><p>From the first idea to the final detail, bring décor, venue setup, catering and coordination together.</p><a href="#booking" class="text-link">Start planning <span class="arw" aria-hidden="true"></span></a></div>
         </article>
+      </div>
+    </section>
+
+    <section class="section menus-section" id="menus">
+      <div class="section-heading">
+        <h2 data-reveal>Menus for <em>every table.</em></h2>
+        <p class="section-intro" data-reveal>Start from one of our set menus and we will shape it around your event, guest count and taste. Ask about any menu for a tailored quotation.</p>
+      </div>
+      <div class="menu-tabs" role="tablist" aria-label="Menu type">
+        <button class="menu-tab" role="tab" id="tab-one" aria-controls="panel-one" aria-selected="true" type="button">One-dish menus <small>9</small></button>
+        <button class="menu-tab" role="tab" id="tab-multi" aria-controls="panel-multi" aria-selected="false" type="button" tabindex="-1">Multi-dish menus <small>10</small></button>
+      </div>
+      <div class="menu-panel" id="panel-one" role="tabpanel" aria-labelledby="tab-one" tabindex="0">
+        <div class="menu-grid">
+          <article class="menu-card">
+            <h3><span>Menu</span> 1</h3>
+            <ul><li>Yakhni Pulao</li><li>Chicken Qorma</li><li>Aloo Tarkari</li><li>Puri</li><li>Plain Naan</li><li>Fresh Salad</li><li>Raita</li><li>Mint Chutney</li><li>Suji Halwa</li><li>Green Tea</li></ul>
+            <button class="text-link menu-pick" type="button" data-menu="One-dish menu 1">Ask about this menu <span class="arw" aria-hidden="true"></span></button>
+          </article>
+          <article class="menu-card">
+            <h3><span>Menu</span> 2</h3>
+            <ul><li>Vegetable Pulao</li><li>Chicken Qorma</li><li>Lahori Channa</li><li>Puri</li><li>Plain Naan</li><li>Kachumar Salad</li><li>Raita</li><li>Mint Chutney</li><li>Suji Halwa</li><li>Kheer</li><li>Green Tea</li></ul>
+            <button class="text-link menu-pick" type="button" data-menu="One-dish menu 2">Ask about this menu <span class="arw" aria-hidden="true"></span></button>
+          </article>
+          <article class="menu-card">
+            <h3><span>Menu</span> 3</h3>
+            <ul><li>Moti Pulao</li><li>Chicken Badami Qorma</li><li>Lahori Channa</li><li>Puri</li><li>Plain Naan</li><li>Kachumar Salad</li><li>Pasta Salad</li><li>Raita</li><li>Mint Chutney</li><li>Suji Halwa</li><li>Shahi Tukra</li><li>Green Tea</li></ul>
+            <button class="text-link menu-pick" type="button" data-menu="One-dish menu 3">Ask about this menu <span class="arw" aria-hidden="true"></span></button>
+          </article>
+          <article class="menu-card">
+            <h3><span>Menu</span> 4</h3>
+            <ul><li>Yakhni Pulao</li><li>Chicken Karahi</li><li>Lahori Channa</li><li>Puri</li><li>Plain Naan</li><li>Apple Cabbage Salad</li><li>Raita</li><li>Mint Chutney</li><li>Suji Halwa</li><li>Kheer</li><li>Green Tea</li></ul>
+            <button class="text-link menu-pick" type="button" data-menu="One-dish menu 4">Ask about this menu <span class="arw" aria-hidden="true"></span></button>
+          </article>
+          <article class="menu-card">
+            <h3><span>Menu</span> 5</h3>
+            <ul><li>Peas Pulao</li><li>Chicken Qorma</li><li>Chicken BBQ Boti</li><li>Puri</li><li>Plain Naan</li><li>Kachumar Salad</li><li>Fresh Salad</li><li>Raita</li><li>Mint Chutney</li><li>Suji Halwa</li><li>Green Tea</li></ul>
+            <button class="text-link menu-pick" type="button" data-menu="One-dish menu 5">Ask about this menu <span class="arw" aria-hidden="true"></span></button>
+          </article>
+          <article class="menu-card">
+            <h3><span>Menu</span> 6</h3>
+            <ul><li>Chicken Sindhi Biryani</li><li>Chicken Achari Qorma</li><li>Plain Naan</li><li>Roghni Naan</li><li>Apple Cabbage Salad</li><li>Macaroni Salad</li><li>Raita</li><li>Mint Chutney</li><li>Cream Caramel</li><li>Kheer</li><li>Green Tea</li></ul>
+            <button class="text-link menu-pick" type="button" data-menu="One-dish menu 6">Ask about this menu <span class="arw" aria-hidden="true"></span></button>
+          </article>
+          <article class="menu-card">
+            <h3><span>Menu</span> 7</h3>
+            <ul><li>Chicken Pulao</li><li>Beef Qorma</li><li>Roghni Naan</li><li>Plain Naan</li><li>Apple Cabbage Salad</li><li>Raita</li><li>Mint Chutney</li><li>Chocolate Mousse <span class="or">or</span> Shahi Tukra</li><li>Fruit Trifle</li><li>Green Tea</li></ul>
+            <button class="text-link menu-pick" type="button" data-menu="One-dish menu 7">Ask about this menu <span class="arw" aria-hidden="true"></span></button>
+          </article>
+          <article class="menu-card">
+            <h3><span>Menu</span> 8</h3>
+            <ul><li>Beef Pulao</li><li>Chicken Hyderabadi Qorma</li><li>Roghni Naan</li><li>Plain Naan</li><li>Russian Salad</li><li>Fresh Salad</li><li>Raita</li><li>Mint Chutney</li><li>Gulab Jamun</li><li>Fruit Trifle</li><li>Green Tea</li></ul>
+            <button class="text-link menu-pick" type="button" data-menu="One-dish menu 8">Ask about this menu <span class="arw" aria-hidden="true"></span></button>
+          </article>
+          <article class="menu-card">
+            <h3><span>Menu</span> 9</h3>
+            <ul><li>Chicken Biryani</li><li>Mutton White Qorma</li><li>Roghni Naan</li><li>Plain Naan</li><li>Apple Cabbage Salad</li><li>Fresh Salad</li><li>Raita &amp; Mint Chutney</li><li>Chocolate Mousse <span class="or">or</span> Cream Caramel</li><li>Gulab Jamun <span class="or">or</span> Fruit Trifle</li><li>Green Tea</li></ul>
+            <button class="text-link menu-pick" type="button" data-menu="One-dish menu 9">Ask about this menu <span class="arw" aria-hidden="true"></span></button>
+          </article>
+        </div>
+      </div>
+      <div class="menu-panel" id="panel-multi" role="tabpanel" aria-labelledby="tab-multi" tabindex="0">
+        <div class="menu-grid">
+          <article class="menu-card">
+            <h3><span>Menu</span> 1</h3>
+            <ul><li>Yakhni <span class="or">or</span> Peas <span class="or">or</span> Vegetable Pulao</li><li>Chicken Qorma</li><li>Lahori Channa</li><li>Fresh Salad</li><li>Mint Chutney</li><li>Suji Halwa</li><li>Plain Naan</li><li>Raita</li><li>Puri</li><li>Green Tea</li></ul>
+            <button class="text-link menu-pick" type="button" data-menu="Multi-dish menu 1">Ask about this menu <span class="arw" aria-hidden="true"></span></button>
+          </article>
+          <article class="menu-card">
+            <h3><span>Menu</span> 2</h3>
+            <ul><li>Yakhni <span class="or">or</span> Vegetable <span class="or">or</span> Peas Pulao</li><li>Chicken Qorma</li><li>Chicken Seekh Kabab</li><li>Lahori Channa</li><li>Aloo Bhujia</li><li>Fresh Salad</li><li>Mint Chutney</li><li>Puri</li><li>Plain Naan</li><li>Suji Halwa</li><li>Green Tea</li></ul>
+            <button class="text-link menu-pick" type="button" data-menu="Multi-dish menu 2">Ask about this menu <span class="arw" aria-hidden="true"></span></button>
+          </article>
+          <article class="menu-card">
+            <h3><span>Menu</span> 3</h3>
+            <ul><li>Chicken Sindhi Biryani <span class="or">or</span> Moti Pulao <span class="or">or</span> Chicken Pulao</li><li>Chicken Karahi <span class="or">or</span> Chicken Qorma <span class="or">or</span> Chicken Achari Qorma</li><li>Lahori Aloo Channa</li><li>Kachumar Salad</li><li>Pasta Salad</li><li>Mint Chutney</li><li>Puri</li><li>Plain Naan</li><li>Suji Halwa</li><li>Green Tea</li></ul>
+            <button class="text-link menu-pick" type="button" data-menu="Multi-dish menu 3">Ask about this menu <span class="arw" aria-hidden="true"></span></button>
+          </article>
+          <article class="menu-card">
+            <h3><span>Menu</span> 4</h3>
+            <ul><li>Vegetable <span class="or">or</span> Peas <span class="or">or</span> Moti Pulao</li><li>Chicken <span class="or">or</span> Mutton Qorma</li><li>Aloo Palak</li><li>Chicken Seekh Kabab</li><li>Apple Cabbage &amp; Red Bean Salad</li><li>Raita</li><li>Roghni Naan &amp; Plain Naan</li><li>Garlic Naan &amp; Kalonji Naan</li><li>Almond Kheer</li><li>Green Tea</li></ul>
+            <button class="text-link menu-pick" type="button" data-menu="Multi-dish menu 4">Ask about this menu <span class="arw" aria-hidden="true"></span></button>
+          </article>
+          <article class="menu-card">
+            <h3><span>Menu</span> 5</h3>
+            <ul><li>Egg Fried Rice</li><li>Chicken with Vegetables</li><li>Chicken Qorma</li><li>Chicken BBQ Boti</li><li>Apple Cabbage Salad</li><li>Pasta Salad</li><li>Raita &amp; Mint Chutney</li><li>Roghni &amp; Plain Naan</li><li>Chocolate Mousse &amp; Almond Kheer</li><li>Fruit Trifle</li><li>Green Tea</li></ul>
+            <button class="text-link menu-pick" type="button" data-menu="Multi-dish menu 5">Ask about this menu <span class="arw" aria-hidden="true"></span></button>
+          </article>
+          <article class="menu-card">
+            <h3><span>Menu</span> 6</h3>
+            <ul><li>Peas <span class="or">or</span> Vegetable <span class="or">or</span> Moti Pulao</li><li>Mutton Qorma</li><li>Aloo Palak</li><li>Chicken BBQ Boti</li><li>Pasta Salad</li><li>Mint Chutney</li><li>Roghni Naan</li><li>Plain Naan</li><li>Fruit Trifle</li><li>Cream Caramel <span class="or">or</span> Suji Halwa <span class="or">or</span> Kheer</li><li>Green Tea</li></ul>
+            <button class="text-link menu-pick" type="button" data-menu="Multi-dish menu 6">Ask about this menu <span class="arw" aria-hidden="true"></span></button>
+          </article>
+          <article class="menu-card">
+            <h3><span>Menu</span> 7</h3>
+            <ul><li>Chicken Pulao <span class="or">or</span> Chicken Biryani <span class="or">or</span> Moti Pulao</li><li>Chicken Badami Qorma <span class="or">or</span> Mutton Badami Qorma</li><li>Chicken Steam Roast</li><li>Chappal Kabab (mini)</li><li>Apple Cabbage Salad</li><li>Macaroni Salad</li><li>Red Bean Salad</li><li>Mint Chutney</li><li>Plain Naan &amp; Roghni Naan</li><li>Garlic Naan &amp; Kalonji Naan</li><li>Almond Kheer</li><li>Fruit Trifle</li><li>Green Tea</li></ul>
+            <button class="text-link menu-pick" type="button" data-menu="Multi-dish menu 7">Ask about this menu <span class="arw" aria-hidden="true"></span></button>
+          </article>
+          <article class="menu-card">
+            <h3><span>Menu</span> 8</h3>
+            <ul><li>Chicken Biryani <span class="or">or</span> Moti Pulao <span class="or">or</span> Chicken Pulao</li><li>Mutton Qorma</li><li>Chicken BBQ Boti <span class="or">or</span> Chicken Steam Roast</li><li>Chicken Seekh Kabab</li><li>Mixed Seasonal Vegetables</li><li>Red Bean Salad</li><li>Apple Cabbage Salad</li><li>Macaroni Salad</li><li>Kachumar Salad</li><li>Raita</li><li>Mint Chutney</li><li>Plain Naan &amp; Roghni Naan</li><li>Garlic Naan &amp; Kalonji Naan</li><li>Fruit Trifle</li><li>Kheer</li><li>Hot Gulab Jamun</li><li>Green Tea</li></ul>
+            <button class="text-link menu-pick" type="button" data-menu="Multi-dish menu 8">Ask about this menu <span class="arw" aria-hidden="true"></span></button>
+          </article>
+          <article class="menu-card">
+            <h3><span>Menu</span> 9</h3>
+            <ul><li>Chicken Pulao <span class="or">or</span> Moti Pulao <span class="or">or</span> Chicken Biryani</li><li>Chicken Karahi</li><li>Mutton Qorma</li><li>Lahori Fried Fish</li><li>Chicken Reshmi Kabab</li><li>Apple Cabbage Salad</li><li>Kachumar Salad</li><li>Pasta Salad</li><li>Raita &amp; Mint Chutney</li><li>Roghni Naan</li><li>Plain Naan</li><li>Shahi Tukra</li><li>Cream Caramel <span class="or">or</span> Kheer</li><li>Green Tea</li></ul>
+            <button class="text-link menu-pick" type="button" data-menu="Multi-dish menu 9">Ask about this menu <span class="arw" aria-hidden="true"></span></button>
+          </article>
+          <article class="menu-card">
+            <h3><span>Menu</span> 10</h3>
+            <ul><li>Soup <span class="or">or</span> Lemon Pani</li><li>Kashmiri Pulao <span class="or">or</span> Chicken Biryani <span class="or">or</span> Moti Pulao</li><li>Mutton Mughlai Qorma <span class="or">or</span> Mutton Kunna</li><li>Chicken Makhni Karahi <span class="or">or</span> Chicken Achari <span class="or">or</span> Chicken Karahi</li><li>Beef Palak</li><li>Finger Fish &amp; Chips</li><li>Chappal Kabab (mini)</li><li>Chicken Malai Boti</li><li>Daal Mash</li><li>Russian Salad</li><li>Pasta Salad</li><li>Red Bean Salad</li><li>Kachumar Salad</li><li>Raita &amp; Mint Chutney</li><li>Assorted Naan (4 types)</li><li>Almond Kheer <span class="or">or</span> Gajar Halwa</li><li>Shahi Tukra</li><li>Gulab Jamun</li><li>Jalebi <span class="or">or</span> Cream Caramel</li><li>Green Tea</li></ul>
+            <button class="text-link menu-pick" type="button" data-menu="Multi-dish menu 10">Ask about this menu <span class="arw" aria-hidden="true"></span></button>
+          </article>
+        </div>
       </div>
     </section>
 
     <section class="about-section" id="about">
       <div class="about-visual">
-        <img src="assets/marquee-tent-setup.webp" alt="Marquee tent with buffet tables and event seating" loading="lazy">
-        <div class="about-stamp"><span>YOUR DAY</span><strong>Our<br>care.</strong><span>EVERY DETAIL</span></div>
+        <div class="about-frame" data-reveal="wipe"><img src="assets/marquee-tent-setup.webp" alt="Marquee tent with buffet tables and event seating" width="1600" height="1200" loading="lazy"></div>
+        <div class="about-stamp" aria-hidden="true"><span>Your day</span><strong>Our<br>care.</strong><span>Every detail</span></div>
       </div>
       <div class="about-copy">
-        <p class="eyebrow"><span></span> THE GRAND EXPERIENCE</p>
-        <h2>Good events are remembered.<br><em>Great details make them.</em></h2>
+        <h2 data-reveal>Good events are remembered. <em>Great details make them.</em></h2>
         <p class="about-lede">We bring food, hospitality, event infrastructure and coordination together through one organised team.</p>
         <p>Our approach is simple: understand what matters to you, plan the details carefully and deliver an experience your guests can enjoy. One point of contact. A coordinated plan. A celebration that feels like yours.</p>
-        <div class="about-points">
-          <div><span>✓</span> Event planning around your needs</div>
-          <div><span>✓</span> Flexible menus and service options</div>
-          <div><span>✓</span> Coordinated tent and venue arrangements</div>
-        </div>
-        <a class="button button-dark" href="#booking">Let's plan together <span>↗</span></a>
+        <ul class="about-points">
+          <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg>Event planning around your needs</li>
+          <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg>Flexible menus and service options</li>
+          <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg>Coordinated tent and venue arrangements</li>
+        </ul>
+        <a class="button button-dark" href="#booking">Let's plan together <span class="arw" aria-hidden="true"></span></a>
       </div>
     </section>
 
     <section class="section packages-section" id="packages">
       <div class="section-heading">
-        <div><p class="eyebrow dark"><span></span> EVENT OPTIONS</p><h2>A plan for every<br><em>kind of gathering.</em></h2></div>
+        <h2 data-reveal>A plan for every <em>kind of gathering.</em></h2>
         <p class="section-intro">Every event is different. Tell us your date, guest count and requirements and we will prepare a quotation that fits your occasion.</p>
       </div>
       <div class="package-grid">
-        <article class="package-card">
-          <span class="package-kicker">01 / FAMILY & PRIVATE</span><h3>Intimate Gatherings</h3><p>For birthdays, family dinners, engagements and at-home celebrations.</p>
+        <article class="package-card" data-reveal style="--i:0">
+          <h3>Intimate Gatherings</h3><p>For birthdays, family dinners, engagements and at-home celebrations.</p>
           <ul><li>Food and catering options</li><li>Serving arrangements</li><li>Optional tent and seating setup</li></ul>
-          <a href="#booking" class="text-link">Request a quotation <span>↗</span></a>
+          <a href="#booking" class="text-link">Request a quotation <span class="arw" aria-hidden="true"></span></a>
         </article>
-        <article class="package-card package-featured">
-          <span class="package-kicker">02 / WEDDINGS & CELEBRATIONS</span><div class="popular-label">FULL-SERVICE OPTION</div><h3>Grand Celebrations</h3><p>For weddings, receptions, mehndi, baraat and walima events.</p>
+        <article class="package-card package-featured" data-reveal style="--i:1">
+          <div class="popular-label">Full-service option</div><h3>Grand Celebrations</h3><p>For weddings, receptions, mehndi, baraat and walima events.</p>
           <ul><li>Customisable catering menus</li><li>Tent, stage and seating coordination</li><li>Event planning and on-day coordination</li></ul>
-          <a href="#booking" class="text-link">Plan your celebration <span>↗</span></a>
+          <a href="#booking" class="text-link">Plan your celebration <span class="arw" aria-hidden="true"></span></a>
         </article>
-        <article class="package-card">
-          <span class="package-kicker">03 / BUSINESS & COMMUNITY</span><h3>Corporate & Large Events</h3><p>For office functions, conferences, community events and large gatherings.</p>
+        <article class="package-card" data-reveal style="--i:2">
+          <h3>Corporate &amp; Large Events</h3><p>For office functions, conferences, community events and large gatherings.</p>
           <ul><li>Buffet and meal service</li><li>Guest and seating arrangements</li><li>Event logistics and coordination</li></ul>
-          <a href="#booking" class="text-link">Discuss your event <span>↗</span></a>
+          <a href="#booking" class="text-link">Discuss your event <span class="arw" aria-hidden="true"></span></a>
         </article>
       </div>
       <p class="package-note">Packages are customised to your venue, guest count, menu and selected services. No fixed prices are displayed until your service rates are confirmed.</p>
     </section>
 
     <section class="gallery-section" id="gallery">
-      <div class="section gallery-heading">
-        <div><p class="eyebrow"><span></span> VISUAL INSPIRATION</p><h2>Set the scene<br><em>for something special.</em></h2></div>
-        <p>View catering, marquee, live cooking and stage arrangements. The collage is a visual concept; the individual event photographs were supplied for this website.</p>
+      <div class="section-heading gallery-heading">
+        <h2 data-reveal>Set the scene <em>for something special.</em></h2>
+        <p class="section-intro">View catering, marquee, live cooking and stage arrangements. The collage is a visual concept; the individual event photographs were supplied for this website.</p>
       </div>
       <div class="gallery-grid">
-        <a class="gallery-item gallery-large" href="assets/event-services-collage.webp" target="_blank" rel="noreferrer"><img src="assets/event-services-collage.webp" alt="Event inspiration collage showing marquee setup, catering, live cooking and stage décor" loading="lazy"><span>Event inspiration</span></a>
-        <a class="gallery-item" href="assets/buffet-catering.webp" target="_blank" rel="noreferrer"><img src="assets/buffet-catering.webp" alt="Buffet catering service with guests being served" loading="lazy"><span>Food & catering</span></a>
-        <a class="gallery-item" href="assets/marquee-tent-setup.webp" target="_blank" rel="noreferrer"><img src="assets/marquee-tent-setup.webp" alt="Decorated marquee tent with dining tables" loading="lazy"><span>Tent & marquee</span></a>
-        <a class="gallery-item" href="assets/live-cooking-tandoor.webp" target="_blank" rel="noreferrer"><img src="assets/live-cooking-tandoor.webp" alt="Traditional live tandoor cooking station" loading="lazy"><span>Live cooking</span></a>
-        <a class="gallery-item" href="assets/mehndi-stage-decoration.webp" target="_blank" rel="noreferrer"><img src="assets/mehndi-stage-decoration.webp" alt="Mehndi stage with floral decoration and seating" loading="lazy"><span>Stage decoration</span></a>
+        <a class="gallery-item gallery-large" href="assets/event-services-collage.webp" target="_blank" rel="noreferrer" data-reveal="wipe"><img src="assets/event-services-collage.webp" alt="Event inspiration collage showing marquee setup, catering, live cooking and stage décor" width="1536" height="1024" loading="lazy"><span>Event inspiration</span></a>
+        <a class="gallery-item" href="assets/buffet-catering.webp" target="_blank" rel="noreferrer" data-reveal="wipe"><img src="assets/buffet-catering.webp" alt="Buffet catering service with guests being served" width="1204" height="1600" loading="lazy"><span>Food &amp; catering</span></a>
+        <a class="gallery-item" href="assets/marquee-tent-setup.webp" target="_blank" rel="noreferrer" data-reveal="wipe"><img src="assets/marquee-tent-setup.webp" alt="Decorated marquee tent with dining tables" width="1600" height="1200" loading="lazy"><span>Tent &amp; marquee</span></a>
+        <a class="gallery-item" href="assets/live-cooking-tandoor.webp" target="_blank" rel="noreferrer" data-reveal="wipe"><img src="assets/live-cooking-tandoor.webp" alt="Traditional live tandoor cooking station" width="1204" height="1600" loading="lazy"><span>Live cooking</span></a>
+        <a class="gallery-item" href="assets/mehndi-stage-decoration.webp" target="_blank" rel="noreferrer" data-reveal="wipe"><img src="assets/mehndi-stage-decoration.webp" alt="Mehndi stage with floral decoration and seating" width="1600" height="1204" loading="lazy"><span>Stage decoration</span></a>
       </div>
     </section>
 
-    <section class="process-section">
+    <section class="process-section" aria-labelledby="processTitle">
       <div class="section process-inner">
-        <div><p class="eyebrow"><span></span> HOW IT WORKS</p><h2>From your idea<br>to <em>the big day.</em></h2><p class="process-intro">A clear, simple process helps keep your event organised from the first conversation.</p></div>
-        <div class="process-steps">
-          <div class="process-step"><span>01</span><div><h3>Tell us your plan</h3><p>Share the event type, date, venue and estimated number of guests.</p></div></div>
-          <div class="process-step"><span>02</span><div><h3>Choose your services</h3><p>Select catering, cooking, tent services or complete event management.</p></div></div>
-          <div class="process-step"><span>03</span><div><h3>Review your quotation</h3><p>We discuss your requirements and prepare a tailored proposal.</p></div></div>
-          <div class="process-step"><span>04</span><div><h3>Enjoy your occasion</h3><p>Our team coordinates the agreed arrangements for your event.</p></div></div>
-        </div>
+        <div class="process-copy"><h2 id="processTitle" data-reveal>From your idea to <em>the big day.</em></h2><p class="process-intro">A clear, simple process helps keep your event organised from the first conversation.</p></div>
+        <ol class="process-steps">
+          <li class="process-step" data-reveal="line" style="--i:0"><span>01</span><div><h3>Tell us your plan</h3><p>Share the event type, date, venue and estimated number of guests.</p></div></li>
+          <li class="process-step" data-reveal="line" style="--i:1"><span>02</span><div><h3>Choose your services</h3><p>Select catering, cooking, tent services or complete event management.</p></div></li>
+          <li class="process-step" data-reveal="line" style="--i:2"><span>03</span><div><h3>Review your quotation</h3><p>We discuss your requirements and prepare a tailored proposal.</p></div></li>
+          <li class="process-step" data-reveal="line" style="--i:3"><span>04</span><div><h3>Enjoy your occasion</h3><p>Our team coordinates the agreed arrangements for your event.</p></div></li>
+        </ol>
       </div>
     </section>
 
     <section class="booking-section" id="booking">
-      <div class="booking-backdrop"></div>
+      <div class="booking-backdrop" aria-hidden="true"></div>
       <div class="section booking-inner">
         <div class="booking-copy">
-          <p class="eyebrow"><span></span> LET'S MAKE IT HAPPEN</p>
-          <h2>Tell us about<br>your <em>event.</em></h2>
+          <h2 data-reveal>Tell us about your <em>event.</em></h2>
           <p>Share a few details and we’ll help you plan the next step. The more you tell us, the better we can understand what you need.</p>
-          <div class="booking-contact"><span class="contact-icon">✦</span><div><strong>Bookings & quotations</strong><small id="whatsappContact">Complete the form and send your request through WhatsApp once the business number is added.</small></div></div>
+          <div class="booking-contact">
+            <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16v11H4z"/><path d="M4 7l8 6 8-6"/></svg>
+            <div><strong>Bookings &amp; quotations</strong><small id="whatsappContact">Complete the form and send your request through WhatsApp once the business number is added.</small></div>
+          </div>
         </div>
         <form class="booking-form" id="bookingForm">
-          <div class="form-heading"><span>BOOKING ENQUIRY</span><span>01 — 05</span></div>
+          <div class="form-heading"><span>Booking enquiry</span><span>Fill in what you know</span></div>
           <div class="form-row">
-            <label>Your name<input name="name" type="text" placeholder="Full name" required></label>
-            <label>Phone number<input name="phone" type="tel" placeholder="Your contact number" required></label>
+            <label>Your name<input name="name" type="text" placeholder="Full name" autocomplete="name"></label>
+            <label>Event type<select name="event"><option value="">Select event type</option><option>Wedding / Reception</option><option>Mehndi / Baraat / Walima</option><option>Birthday / Private party</option><option>Corporate event</option><option>Family gathering</option><option>Other</option></select></label>
           </div>
           <div class="form-row">
-            <label>Event type<select name="event" required><option value="">Select event type</option><option>Wedding / Reception</option><option>Mehndi / Baraat / Walima</option><option>Birthday / Private party</option><option>Corporate event</option><option>Family gathering</option><option>Other</option></select></label>
             <label>Event date<input name="date" type="date"></label>
+            <label>Expected guests<input name="guests" type="number" min="1" inputmode="numeric" placeholder="e.g. 150"></label>
           </div>
           <div class="form-row">
-            <label>Expected guests<input name="guests" type="number" min="1" placeholder="e.g. 150"></label>
-            <label>Required services<select name="service" required><option value="">Choose a service</option><option>Food & catering</option><option>Tent services</option><option>Food & live cooking</option><option>Complete event organising</option><option>Multiple services</option></select></label>
+            <label>Services needed<select name="service"><option value="">Choose a service</option><option>Food & catering</option><option>Tent services</option><option>Food & live cooking</option><option>Complete event organising</option><option>Multiple services</option></select></label>
+            <label>Venue / location<input name="venue" type="text" placeholder="Event venue or area"></label>
           </div>
-          <label>Venue / location<input name="venue" type="text" placeholder="Event venue or area"></label>
           <label>Tell us more<textarea name="details" rows="3" placeholder="Menu ideas, setup requirements or anything else we should know"></textarea></label>
-          <button class="button button-gold form-submit" type="submit">Send Booking Enquiry <span>↗</span></button>
-          <p class="form-disclaimer" id="formMessage">Your details will be used only to respond to your event enquiry.</p>
+          <button class="button button-gold form-submit" type="submit"><svg class="wa-icon" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.3.6 4.5 1.8 6.5L3 29l6.9-1.8c1.9 1 4 1.6 6.1 1.6 7.2 0 13-5.7 13-12.8C29 8.7 23.2 3 16 3zm0 23.5c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.3 9.9 10.1 5.2 16 5.2s10.7 4.7 10.7 10.6S21.9 26.5 16 26.5zm5.9-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>Send on WhatsApp</button>
+          <p class="form-disclaimer" id="formMessage" role="status" aria-live="polite">Your details will be used only to respond to your event enquiry.</p>
         </form>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
+    <a href="#booking" class="footer-cta" data-reveal>Let's plan <em>your event</em> <span class="arw" aria-hidden="true"></span></a>
     <div class="footer-main">
-      <a class="brand footer-brand" href="#top"><span class="brand-mark">G<span>E</span></span><span class="brand-copy"><strong>GRAND EVENTS</strong><small>& CATERING</small></span></a>
+      <a class="brand footer-brand" href="#top" aria-label="Grand Events and Catering home"><span class="brand-mark" aria-hidden="true">G<span>E</span></span><span class="brand-copy"><strong>Grand Events</strong><small>&amp; Catering</small></span></a>
       <p>Food, hospitality and complete event arrangements — thoughtfully brought together for moments that matter.</p>
-      <a href="#booking" class="footer-cta">Let's plan your event <span>↗</span></a>
     </div>
-    <div class="footer-bottom"><span>© <span id="year"></span> Grand Events & Catering. All rights reserved.</span><span>FOOD · TENTS · EVENTS</span><a href="#top">BACK TO TOP ↑</a></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Grand Events &amp; Catering. All rights reserved.</span><span>Food · Tents · Events</span><a href="#top">Back to top ↑</a></div>
   </footer>
-  <a class="whatsapp-float" id="whatsappFloat" href="#" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp" hidden>
+
+  <a class="whatsapp-float" id="whatsappFloat" href="#booking" aria-label="Chat with us on WhatsApp">
     <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.3.6 4.5 1.8 6.5L3 29l6.9-1.8c1.9 1 4 1.6 6.1 1.6 7.2 0 13-5.7 13-12.8C29 8.7 23.2 3 16 3zm0 23.5c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.3 9.9 10.1 5.2 16 5.2s10.7 4.7 10.7 10.6S21.9 26.5 16 26.5zm5.9-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
   </a>
   <script src="script.js"></script>

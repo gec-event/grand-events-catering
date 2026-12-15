@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "italic-serif-display",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-15T17:31:50.340Z",
+        "reason": "user chose to keep the existing look, whose signature is gold italic emphasis words in serif headings"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-15T17:31:50.349Z",
+        "reason": "user chose to keep the existing navy, gold and cream palette"
+      }
+    ]
+  }
+}

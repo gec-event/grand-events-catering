@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#0f1a29"/>
+  <rect x="7" y="7" width="50" height="50" fill="none" stroke="#c8a66a" stroke-width="2"/>
+  <text x="29" y="44" text-anchor="middle" font-family="'Bodoni Moda','Didot','Bodoni 72',Georgia,'Times New Roman',serif" font-size="31" fill="#e0c48f">G</text>
+  <text x="43" y="46" text-anchor="middle" font-family="'Bodoni Moda','Didot','Bodoni 72',Georgia,'Times New Roman',serif" font-size="19" font-style="italic" fill="#e0c48f">E</text>
+</svg>
