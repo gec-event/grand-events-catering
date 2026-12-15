@@ -61,7 +61,7 @@ const spy = new IntersectionObserver((entries) => {
 }, { rootMargin: "-45% 0px -50% 0px" });
 navLinks.forEach(a => { const s = document.querySelector(a.getAttribute("href")); if (s) spy.observe(s); });
 // Sections without a nav link clear the highlight when they reach the middle of the screen.
-document.querySelectorAll(".process-section, #booking").forEach(s => { if (!s.id) s.id = "how-it-works"; spy.observe(s); });
+document.querySelectorAll(".process-section, #faq, #booking").forEach(s => { if (!s.id) s.id = "how-it-works"; spy.observe(s); });
 
 document.getElementById("year").textContent = new Date().getFullYear();
 
