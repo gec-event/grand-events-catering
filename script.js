@@ -5,7 +5,7 @@
   Example format for Pakistan: 923001234567 (do not include + or spaces).
 */
 const SITE_CONFIG = {
-  whatsappNumber: "", // e.g. "923001234567"
+  whatsappNumber: "923001234567", // TEST NUMBER: replace with the real business number before publishing
   businessName: "Grand Events & Catering"
 };
 
@@ -25,6 +25,22 @@ if (menuToggle && nav) {
 
 document.getElementById("year").textContent = new Date().getFullYear();
 
+const whatsappNumber = (SITE_CONFIG.whatsappNumber || "").replace(/\D/g, "");
+if (whatsappNumber) {
+  const chatUrl = `https://wa.me/${whatsappNumber}`;
+  const floatButton = document.getElementById("whatsappFloat");
+  floatButton.href = chatUrl;
+  floatButton.hidden = false;
+  const contact = document.getElementById("whatsappContact");
+  contact.textContent = "Fill in the form, or message us directly on WhatsApp: ";
+  const link = document.createElement("a");
+  link.href = chatUrl;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  link.textContent = `+${whatsappNumber}`;
+  contact.append(link);
+}
+
 const bookingForm = document.getElementById("bookingForm");
 const formMessage = document.getElementById("formMessage");
 if (bookingForm) {
@@ -43,13 +59,12 @@ if (bookingForm) {
     ];
     const message = `Booking enquiry for ${SITE_CONFIG.businessName}\n\n` +
       fields.map(([label, value]) => `${label}: ${value}`).join("\n");
-    const number = (SITE_CONFIG.whatsappNumber || "").replace(/\D/g, "");
-    if (!number) {
+    if (!whatsappNumber) {
       formMessage.textContent = "The enquiry form is ready. Add your WhatsApp number in script.js (SITE_CONFIG.whatsappNumber) to receive booking requests.";
       formMessage.style.color = "#9a5c22";
       return;
     }
-    const url = `https://wa.me/${number}?text=${encodeURIComponent(message)}`;
+    const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
     window.open(url, "_blank", "noopener,noreferrer");
     formMessage.textContent = "Your booking enquiry has been prepared in WhatsApp. Please press Send there to submit it.";
     formMessage.style.color = "#4f7a57";
