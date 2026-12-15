@@ -263,6 +263,8 @@ a:hover .arw,button:hover .arw{transform:translate(2px,-2px)}
 .footer-main>p a{color:var(--gold-2);border-bottom:1px solid currentColor}
 .footer-bottom{border-top:1px solid var(--line-navy);padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;color:var(--on-navy-2);font-size:.6875rem}
 .footer-bottom a{color:var(--gold-2)}
+.footer-bottom .ga-note{text-transform:none;letter-spacing:.02em;font-weight:400;font-size:.75rem}
+.ga-note a{border-bottom:1px solid currentColor}
 
 /* WhatsApp button */
 .whatsapp-float{position:fixed;right:22px;bottom:22px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.28);transition:transform .3s var(--ease-out)}
@@ -379,5 +381,5 @@ a:hover .arw,button:hover .arw{transform:translate(2px,-2px)}
   .process-step>span{font-size:1.75rem}
   .process-step h3{font-size:1.3rem}
   .footer-bottom{flex-direction:column;gap:.5rem}
-  .footer-bottom span:nth-child(2){display:none}
+  .site-footer{padding-bottom:6rem}
 }

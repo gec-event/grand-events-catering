@@ -25,6 +25,12 @@ if (menuToggle && nav) {
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && nav.classList.contains("open")) { setMenu(false); menuToggle.focus(); } });
 }
 
+// Analytics: count taps on any direct WhatsApp link as a lead (the link itself carries no visitor data).
+document.addEventListener("click", (e) => {
+  const link = e.target.closest('a[href*="wa.me/"]');
+  if (link && window.gtag) gtag("event", "generate_lead", { method: link.id === "whatsappFloat" ? "whatsapp_button" : "whatsapp_link" });
+});
+
 // Header: solid once the hero scrolls away.
 const header = document.querySelector(".site-header");
 const onScroll = () => header.classList.toggle("is-scrolled", window.scrollY > 40);
@@ -136,6 +142,7 @@ if (bookingForm) {
       return;
     }
     const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+    if (window.gtag) gtag("event", "generate_lead", { method: "whatsapp_form" });
     window.open(url, "_blank", "noopener,noreferrer");
     formMessage.textContent = "Your booking enquiry has been prepared in WhatsApp. Please press Send there to submit it.";
     formMessage.style.color = "#4f7a57";
