@@ -5,7 +5,7 @@
   Example format for Pakistan: 923001234567 (do not include + or spaces).
 */
 const SITE_CONFIG = {
-  whatsappNumber: "923212665577",
+  whatsappNumber: "923300730333",
   businessName: "Grand Events & Catering"
 };
 
