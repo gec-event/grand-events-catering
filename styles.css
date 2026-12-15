@@ -263,6 +263,7 @@ a:hover .arw,button:hover .arw{transform:translate(2px,-2px)}
 .footer-main>p a{color:var(--gold-2);border-bottom:1px solid currentColor}
 .footer-bottom{border-top:1px solid var(--line-navy);padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;color:var(--on-navy-2);font-size:.6875rem}
 .footer-bottom a{color:var(--gold-2)}
+.footer-bottom{line-height:1.6}
 .footer-bottom .ga-note{text-transform:none;letter-spacing:.02em;font-weight:400;font-size:.75rem}
 .ga-note a{border-bottom:1px solid currentColor}
 
